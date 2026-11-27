@@ -7,7 +7,7 @@ Mis seis proyectos públicos de creación más reciente. Esta lista se actualiza
 <!-- RECENT:START -->
 | Proyecto | Descripción | Creado |
 | --- | --- | --- |
-| <a href="https://github.com/dejotaerre/projektor">projektor</a> | Reproductor multimedia para Linux con Rust, GTK4 y libmpv. Biblioteca local SQLite y metadatos opcionales de TMDB. En desarrollo. | 2026-11-26 |
+| <a href="https://github.com/dejotaerre/projektor">projektor</a> | Native Linux media library and player with Rust, GTK4, libmpv, optional TMDB/OpenSubtitles and Google Cast. Early source preview. | 2026-11-26 |
 | <a href="https://github.com/dejotaerre/grub-spectrum-plus3-crt">grub-spectrum-plus3-crt</a> | ZX Spectrum +3-inspired GRUB 2 theme with a 4:3 CRT effect, six visible rows, and a reversible theme selector. | 2026-11-21 |
 | <a href="https://github.com/dejotaerre/vetustware">vetustware</a> | Native Linux frontend for browsing and playing DOS, ScummVM, Atari 2600 and arcade games from your local collection. Built with C++20 and Qt Quick. | 2026-10-31 |
 | <a href="https://github.com/dejotaerre/modelcrate">modelcrate</a> | Native GTK4/libadwaita manager for local AI models: Hugging Face discovery, Ollama downloads and hardware-aware suggestions. | 2026-10-25 |
